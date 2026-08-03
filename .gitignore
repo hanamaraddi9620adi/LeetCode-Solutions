@@ -1,0 +1,16 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+a.out
+hanam.exe
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build dirs
+build/
+bin/
