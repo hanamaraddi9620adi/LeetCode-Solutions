@@ -1,4 +1,4 @@
-# <Problem Number>. <Problem Title>
+git commit -m "refactor(repo): restructure into 20-phase topic-based layout"# <Problem Number>. <Problem Title>
 
 > 🔗 **Link:** https://leetcode.com/problems/<slug>/
 > 🏷️ **Topics:** Arrays, Hashing
