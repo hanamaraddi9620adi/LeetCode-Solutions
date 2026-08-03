@@ -19,8 +19,26 @@
  *    Time  : O(n * d)  — d = digits per number (<= 6 here, so
  *                        effectively O(n))
  *    Space : O(1)      — only counters, no extra structures
+ * 
+ * Programming language fundamentals --->> pointers 
+ * 
+ * 
+ * robust version is beloiw 
+ * bcoz the value 0 has 1 digit so as we know that do while will be running for atlest 1 time take use of it 
+ * 
+ * int digits = 0;
+int temp = nums[i];
+do {
+    temp /= 10;
+    digits++;
+} while (temp > 0);
+ * A do-while guarantees at least one iteration. This is exactly the kind of edge case an interviewer probes for — "what if the input contains zero?" Being the one who raises it unprompted is a strong signal.
+ * 
+ * 
  * ============================================================
  */
+
+
 
 #include <stdio.h>
 
