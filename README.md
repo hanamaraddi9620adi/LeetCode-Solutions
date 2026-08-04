@@ -22,10 +22,10 @@
 
 | Difficulty | Solved | Sprint Target |
 |:----------:|:------:|:-------------:|
-| 🟢 Easy    | 1      | 20+           |
-| 🟡 Medium  | 0      | 28+           |
-| 🔴 Hard    | 0      | 12+           |
-| **Total**  | **1**  | **60+**       |
+| 🟢 Easy    | 4      | 140+          |
+| 🟡 Medium  | 0      | 400+          |
+| 🔴 Hard    | 0      | 120+          |
+| **Total**  | **4**  | **660+**       |
 
 > Updated with every commit. See [ROADMAP.md](ROADMAP.md) for the phase-wise plan.
 
