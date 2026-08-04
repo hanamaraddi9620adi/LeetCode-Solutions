@@ -11,7 +11,7 @@
  *  Memory     : 20.29 MB  — beats 84.82%
  *  Testcases  : 75 / 75 passed
  * ------------------------------------------------------------
- *  Approach:
+ *  Approach: Two Pointer approach
  *    Two pointers on a single array. `j` marks the slot where
  *    the next non-zero element belongs; `i` scans forward.
  *    Whenever `i` lands on a non-zero, swap it into position
