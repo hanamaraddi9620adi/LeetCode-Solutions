@@ -24,3 +24,5 @@ int* findDisappearedNumbers(int* nums, int numsSize, int* returnSize) {
 
     return ans;
 }
+
+//this is the logic part of the problem 
